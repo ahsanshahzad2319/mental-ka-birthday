@@ -1,0 +1,65 @@
+body{
+font-family:Arial;
+text-align:center;
+background:#e5c6d0;
+overflow-x:hidden;
+}
+
+.btn{
+display:block;
+background:#ff3b7f;
+color:white;
+padding:16px;
+margin:18px auto;
+border-radius:40px;
+width:260px;
+font-size:22px;
+text-decoration:none;
+}
+
+.cake{
+font-size:140px;
+margin-top:80px;
+}
+
+.hidden{
+display:none;
+}
+
+/* fireworks */
+
+.fire{
+position:fixed;
+width:6px;
+height:6px;
+border-radius:50%;
+animation:explode 1.5s linear infinite;
+}
+
+@keyframes explode{
+
+0%{
+transform:scale(1);
+opacity:1;
+}
+
+100%{
+transform:scale(25);
+opacity:0;
+}
+
+}
+
+/* cake cutting animation */
+
+.cut{
+animation:cutcake 1.2s forwards;
+}
+
+@keyframes cutcake{
+
+0%{transform:scale(1);}
+50%{transform:rotate(-10deg) scale(0.9);}
+100%{transform:scale(0);}
+
+}

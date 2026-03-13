@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Cake</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="cake" class="cake">🎂</div>
+
+<button id="knifeBtn" class="btn" onclick="cutCake()">Cut with Knife 🔪</button>
+
+<br>
+
+<a href="home.html" class="btn">Home</a>
+
+<script src="script.js"></script>
+
+<script>
+
+if(cakeStatus()){
+
+document.getElementById("cake").innerHTML="🍰"
+
+document.getElementById("knifeBtn").classList.add("hidden")
+
+}
+
+</script>
+
+</body>
+</html>
